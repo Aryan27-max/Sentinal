@@ -13,7 +13,6 @@ Sentinel tails a live, growing log file and learns what "normal" looks like for 
 <p>
 <b>Team Aurora</b><br/>
 <img src="https://img.shields.io/badge/Aryan_Gupta-Team_Aurora-7B61FF?style=for-the-badge" alt="Aryan Gupta"/>
-<img src="https://img.shields.io/badge/Charvee_Masand-Team_Aurora-FF375F?style=for-the-badge" alt="Charvee Masand"/>
 </p>
 
 </td>
@@ -324,5 +323,4 @@ Every WebSocket message uses the same envelope: `{ "type": "...", "data": { ... 
 <p align="center">
 Built with care by <b>Team Aurora</b><br/><br/>
 <img src="https://img.shields.io/badge/Aryan_Gupta-7B61FF?style=for-the-badge" alt="Aryan Gupta"/>
-<img src="https://img.shields.io/badge/Charvee_Masand-FF375F?style=for-the-badge" alt="Charvee Masand"/>
 </p>
